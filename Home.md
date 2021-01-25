@@ -17,6 +17,13 @@ The purpose of this advanced research seminar is to explore the ways that crypto
 
 A full list of weekly papers and topics [can be found here](Syllabus). 
 
+### Project due dates
+
+* 2/15: Figure out what you’re interested in and propose it
+* 3/8: Project midterm report
+* 4/8 Project update
+* 4/29 Project due
+
 ### Grading
 
 This is a research-focused class and the goal is to make a meaningful contribution to the area you choose. The majority of the grade is based on your project output in this class. The remainder will be based on presentations and discussion of in-class topics. 
