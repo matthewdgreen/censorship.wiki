@@ -31,6 +31,10 @@ This page contains a list of papers and topics that may be of interest for prese
 * [No Place to Hide: Inadvertent Location Privacy Leaks on Twitter](https://petsymposium.org/2019/files/papers/issue4/popets-2019-0064.pdf)
 * [Subtle Censorship via Adversarial Fakeness in Kyrgyzstan](https://petsymposium.org/2019/files/hotpets/proposals/schwartz_overdorf_hotpets.pdf)
 
+### Encrypted messaging
+
+* [Security Analysis of End-to-End Encryption in Telegram](https://caislab.kaist.ac.kr/publication/paper_files/2017/SCIS17_JU.pdf)
+
 ### Political organizing and misinformation
 
 * [What they do in the shadows: examining the far-right networks on Telegram](https://www.tandfonline.com/doi/epub/10.1080/1369118X.2020.1803946?needAccess=true)
