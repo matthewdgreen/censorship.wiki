@@ -26,11 +26,14 @@ This page contains a list of papers and topics that may be of interest for prese
 * [Reputable List Curation from Decentralized Voting](https://petsymposium.org/2020/files/papers/issue4/popets-2020-0072.pdf)
 * [PrivacyPass](https://petsymposium.org/2018/files/papers/issue3/popets-2018-0026.pdf)
 
-### Social networks
+### Social network, technology
 
 * [No Place to Hide: Inadvertent Location Privacy Leaks on Twitter](https://petsymposium.org/2019/files/papers/issue4/popets-2019-0064.pdf)
 * [Subtle Censorship via Adversarial Fakeness in Kyrgyzstan](https://petsymposium.org/2019/files/hotpets/proposals/schwartz_overdorf_hotpets.pdf)
 
+### Political organizing and misinformation
+
+* [What they do in the shadows: examining the far-right networks on Telegram](https://www.tandfonline.com/doi/epub/10.1080/1369118X.2020.1803946?needAccess=true)
 ### Mesh networking
 
 * [Tracking Anonymized Bluetooth Devices](https://petsymposium.org/2019/files/papers/issue3/popets-2019-0036.pdf)
