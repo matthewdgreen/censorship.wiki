@@ -11,8 +11,19 @@ This page contains a list of papers and topics that may be of interest for prese
 ### Censorship-resistant networking
 
 * [Running Refraction Networking for Real](https://petsymposium.org/2020/files/papers/issue4/popets-2020-0073.pdf)
+* [SiegeBreaker: An SDN Based Practical DecoyRouting System](https://petsymposium.org/2020/files/papers/issue3/popets-2020-0051.pdf)
+* [MoneyMorph: Censorship Resistant Rendezvous using Permissionless Cryptocurrencies](https://petsymposium.org/2020/files/papers/issue3/popets-2020-0058.pdf)
+
+### Tor and anonymous communications
+
+* [DPSelect: A Differential Privacy Based GuardRelay Selection Algorithm for Tor](https://petsymposium.org/2019/files/papers/issue2/popets-2019-0025.pdf)
+* [ConsenSGX: Scaling Anonymous Communications Networks with Trusted Execution Environments](https://petsymposium.org/2019/files/papers/issue3/popets-2019-0050.pdf)
 
 ### Reputation and abuse
 
 * [SoK: Reputation Systems](https://petsymposium.org/2021/files/papers/issue1/popets-2021-0007.pdf)
 * [Reputable List Curation from Decentralized Voting](https://petsymposium.org/2020/files/papers/issue4/popets-2020-0072.pdf)
+
+### Social networks
+
+* [No Place to Hide: Inadvertent Location Privacy Leaks on Twitter](https://petsymposium.org/2019/files/papers/issue4/popets-2019-0064.pdf)
