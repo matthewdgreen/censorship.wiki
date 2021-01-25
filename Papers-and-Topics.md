@@ -13,6 +13,7 @@ This page contains a list of papers and topics that may be of interest for prese
 * [Running Refraction Networking for Real](https://petsymposium.org/2020/files/papers/issue4/popets-2020-0073.pdf)
 * [SiegeBreaker: An SDN Based Practical DecoyRouting System](https://petsymposium.org/2020/files/papers/issue3/popets-2020-0051.pdf)
 * [MoneyMorph: Censorship Resistant Rendezvous using Permissionless Cryptocurrencies](https://petsymposium.org/2020/files/papers/issue3/popets-2020-0058.pdf)
+* [Secure asymmetry and deployability for decoy routing systems](https://petsymposium.org/2018/files/papers/issue3/popets-2018-0020.pdf)
 
 ### Tor and anonymous communications
 
@@ -23,7 +24,13 @@ This page contains a list of papers and topics that may be of interest for prese
 
 * [SoK: Reputation Systems](https://petsymposium.org/2021/files/papers/issue1/popets-2021-0007.pdf)
 * [Reputable List Curation from Decentralized Voting](https://petsymposium.org/2020/files/papers/issue4/popets-2020-0072.pdf)
+* [PrivacyPass](https://petsymposium.org/2018/files/papers/issue3/popets-2018-0026.pdf)
 
 ### Social networks
 
 * [No Place to Hide: Inadvertent Location Privacy Leaks on Twitter](https://petsymposium.org/2019/files/papers/issue4/popets-2019-0064.pdf)
+* [Subtle Censorship via Adversarial Fakeness in Kyrgyzstan](https://petsymposium.org/2019/files/hotpets/proposals/schwartz_overdorf_hotpets.pdf)
+
+### Mesh networking
+
+* [Tracking Anonymized Bluetooth Devices](https://petsymposium.org/2019/files/papers/issue3/popets-2019-0036.pdf)
