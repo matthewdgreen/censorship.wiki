@@ -41,3 +41,8 @@ This page contains a list of papers and topics that may be of interest for prese
 ### Mesh networking
 
 * [Tracking Anonymized Bluetooth Devices](https://petsymposium.org/2019/files/papers/issue3/popets-2019-0036.pdf)
+
+### State-sponsored censorship (case reports)
+
+* [Telecom and Internet Surveillance in Ethiopia (2014)](https://www.hrw.org/report/2014/03/25/they-know-everything-we-do/telecom-and-internet-surveillance-ethiopia)
+* [Internet distrupted in Russia amid opposition protests](https://netblocks.org/reports/internet-disrupted-in-russia-amid-opposition-protests-98aRXQAo)
