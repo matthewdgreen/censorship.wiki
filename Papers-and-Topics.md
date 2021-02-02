@@ -3,6 +3,8 @@ This page contains a list of papers and topics that may be of interest for prese
 ### Anonymous communications and Mixnets
 
 * [Comprehensive Anonymity Trilemma: User Coordination is not enough](https://petsymposium.org/2020/files/papers/issue3/popets-2020-0056.pdf)
+* [Loopix](https://www.usenix.org/system/files/conference/usenixsecurity17/sec17-piotrowska.pdf)
+* [MCMix](https://www.usenix.org/system/files/conference/usenixsecurity17/sec17-alexopoulos.pdf)
 
 ### Censorship-resistant publication
 
@@ -53,3 +55,11 @@ This page contains a list of papers and topics that may be of interest for prese
 
 * [Telecom and Internet Surveillance in Ethiopia (2014)](https://www.hrw.org/report/2014/03/25/they-know-everything-we-do/telecom-and-internet-surveillance-ethiopia)
 * [Internet distrupted in Russia amid opposition protests](https://netblocks.org/reports/internet-disrupted-in-russia-amid-opposition-protests-98aRXQAo)
+
+### Malicious behavior
+
+* [Malicious use of Tor](https://www.pnas.org/content/117/50/31716)
+
+### Miscellaneous 
+
+* [Blind CAs](https://acrab.isi.jhu.edu/s/plxs91/blind_certificate_authorities)
