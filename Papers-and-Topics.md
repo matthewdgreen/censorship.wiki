@@ -8,12 +8,17 @@ This page contains a list of papers and topics that may be of interest for prese
 
 * [Too Close for Comfort ... Censorship in the Era of CDNs](https://petsymposium.org/2021/files/papers/issue2/popets-2021-0023.pdf)
 
+### Content censorship
+
+* [Proof of censorship](https://fc18.ifca.ai/preproceedings/95.pdf)
+
 ### Censorship-resistant networking
 
 * [Running Refraction Networking for Real](https://petsymposium.org/2020/files/papers/issue4/popets-2020-0073.pdf)
 * [SiegeBreaker: An SDN Based Practical DecoyRouting System](https://petsymposium.org/2020/files/papers/issue3/popets-2020-0051.pdf)
 * [MoneyMorph: Censorship Resistant Rendezvous using Permissionless Cryptocurrencies](https://petsymposium.org/2020/files/papers/issue3/popets-2020-0058.pdf)
 * [Secure asymmetry and deployability for decoy routing systems](https://petsymposium.org/2018/files/papers/issue3/popets-2018-0020.pdf)
+* [The use of TLS in censorship circumvention](https://www.ndss-symposium.org/wp-content/uploads/2019/02/ndss2019_03B-2-1_Frolov_paper.pdf)
 
 ### Tor and anonymous communications
 
@@ -25,6 +30,7 @@ This page contains a list of papers and topics that may be of interest for prese
 * [SoK: Reputation Systems](https://petsymposium.org/2021/files/papers/issue1/popets-2021-0007.pdf)
 * [Reputable List Curation from Decentralized Voting](https://petsymposium.org/2020/files/papers/issue4/popets-2020-0072.pdf)
 * [PrivacyPass](https://petsymposium.org/2018/files/papers/issue3/popets-2018-0026.pdf)
+* [Updatable anonymous credentials](https://eprint.iacr.org/2019/169.pdf)
 
 ### Social network, technology
 
@@ -34,6 +40,7 @@ This page contains a list of papers and topics that may be of interest for prese
 ### Encrypted messaging
 
 * [Security Analysis of End-to-End Encryption in Telegram](https://caislab.kaist.ac.kr/publication/paper_files/2017/SCIS17_JU.pdf)
+* [Practical traffic analysis attacks on encrypted messaging](https://arxiv.org/pdf/2005.00508.pdf)
 
 ### Political organizing and misinformation
 
