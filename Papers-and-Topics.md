@@ -26,6 +26,7 @@ This page contains a list of papers and topics that may be of interest for prese
 
 * [DPSelect: A Differential Privacy Based GuardRelay Selection Algorithm for Tor](https://petsymposium.org/2019/files/papers/issue2/popets-2019-0025.pdf)
 * [ConsenSGX: Scaling Anonymous Communications Networks with Trusted Execution Environments](https://petsymposium.org/2019/files/papers/issue3/popets-2019-0050.pdf)
+* [A survey of Tor attacks](https://arxiv.org/abs/2009.13018)
 
 ### Reputation and abuse
 
