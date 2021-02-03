@@ -16,6 +16,7 @@ This page contains a list of papers and topics that may be of interest for prese
 
 ### Censorship-resistant networking
 
+* [Refraction Networking](https://refraction.network/)
 * [Running Refraction Networking for Real](https://petsymposium.org/2020/files/papers/issue4/popets-2020-0073.pdf)
 * [SiegeBreaker: An SDN Based Practical DecoyRouting System](https://petsymposium.org/2020/files/papers/issue3/popets-2020-0051.pdf)
 * [MoneyMorph: Censorship Resistant Rendezvous using Permissionless Cryptocurrencies](https://petsymposium.org/2020/files/papers/issue3/popets-2020-0058.pdf)
@@ -61,6 +62,9 @@ This page contains a list of papers and topics that may be of interest for prese
 
 * [Malicious use of Tor](https://www.pnas.org/content/117/50/31716)
 
-### Miscellaneous 
+### Private Retrieval 
 
 * [Blind CAs](https://acrab.isi.jhu.edu/s/plxs91/blind_certificate_authorities)
+* [PIR with sublinear online time](https://eprint.iacr.org/2019/1075.pdf)
+* [Private stateful IR](https://dl.acm.org/doi/pdf/10.1145/3243734.3243821)
+* [Optimal PIR](https://cypherpunks.ca/~iang/pubs/orpir-usenix.pdf)
