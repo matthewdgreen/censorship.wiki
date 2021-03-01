@@ -20,7 +20,7 @@ A full list of weekly papers and topics [can be found here](Syllabus).
 ### Project due dates
 
 * 2/15: Figure out what you’re interested in and propose it
-* 3/8: Project midterm report
+* 3/15: Project midterm report
 * 4/8 Project update
 * 4/29 Project due
 
